@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | CHARUSAT</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/premium-dashboard.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <header class="sidebar-header">
+            <a href="#" class="brand">
+                <img src="/img/image-2.png" alt="Logo" class="brand-logo">
+                <span class="brand-name">Portal</span>
+            </a>
+        </header>
+        
+        <nav class="nav-links">
+            <a href="#" class="nav-item active">
+                <i class="fas fa-th-large"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-search"></i>
+                <span>Find Internships</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-file-alt"></i>
+                <span>My Applications</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-chart-line"></i>
+                <span>Progress Reports</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-user"></i>
+                <span>Profile Settings</span>
+            </a>
+        </nav>
+        
+        <div class="sidebar-footer" style="margin-top: auto;">
+            <a href="/index.html" class="nav-item logout">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Log out</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-wrapper">
+        <header class="top-bar">
+            <div class="page-title">
+                <h2>Welcome back, <span id="studentName">Alex</span>! 👋</h2>
+            </div>
+            
+            <div class="user-profile-bar">
+                <div class="notification-badge">
+                    <i class="far fa-bell"></i>
+                    <span class="badge-dot"></span>
+                </div>
+                <div class="profile-group" style="display: flex; align-items: center; gap: 10px; border-left: 1px solid #eee; padding-left: 20px;">
+                    <div class="text-right" style="text-align: right;">
+                        <h4 style="font-size: 0.9rem;">Alex Johnson</h4>
+                        <p style="font-size: 0.75rem; color: #7f8c8d;">21CSP01 | Sem 6</p>
+                    </div>
+                    <img src="https://ui-avatars.com/api/?name=Alex+Johnson&background=7b1fa2&color=fff" alt="Avatar" class="user-avatar">
+                </div>
+            </div>
+        </header>
+
+        <section class="content-area">
+            <!-- Stats Grid -->
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <i class="fas fa-paper-plane"></i>
+                    </div>
+                    <span>Total Applications</span>
+                    <h3>12</h3>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon purple">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <span>Active Offers</span>
+                    <h3>2</h3>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <span>Selected</span>
+                    <h3>1</h3>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon orange">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <span>Days Left for Deadline</span>
+                    <h3>14</h3>
+                </div>
+            </div>
+
+            <!-- Featured Internships -->
+            <div class="section-header">
+                <h3>Recommended for You</h3>
+                <a href="#" class="view-all">See All Postings</a>
+            </div>
+
+            <div class="internships-row">
+                <!-- Internship Card 1 -->
+                <div class="internship-card">
+                    <div class="company-box">
+                        <div class="comp-logo">T</div>
+                        <div class="comp-info">
+                            <h4>TechCorp</h4>
+                            <p>Ahmedabad • IT Services</p>
+                        </div>
+                    </div>
+                    <h2>Full Stack Developer Intern</h2>
+                    <div class="tag-list">
+                        <span class="tag">MERN Stack</span>
+                        <span class="tag">3 Months</span>
+                        <span class="tag">On-site</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stipend">₹ 15,000 / month</div>
+                        <button class="btn-apply">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Internship Card 2 -->
+                <div class="internship-card">
+                    <div class="company-box">
+                        <div class="comp-logo">I</div>
+                        <div class="comp-info">
+                            <h4>InnoSoft AI</h4>
+                            <p>Bangalore • Artifical Intelligence</p>
+                        </div>
+                    </div>
+                    <h2>Data Science & ML Intern</h2>
+                    <div class="tag-list">
+                        <span class="tag">Python</span>
+                        <span class="tag">6 Months</span>
+                        <span class="tag">Remote</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stipend">₹ 20,000 / month</div>
+                        <button class="btn-apply">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Internship Card 3 -->
+                <div class="internship-card">
+                    <div class="company-box">
+                        <div class="comp-logo">C</div>
+                        <div class="comp-info">
+                            <h4>CloudNeta</h4>
+                            <p>Hyderabad • Cloud Solutions</p>
+                        </div>
+                    </div>
+                    <h2>DevOps Engineer Intern</h2>
+                    <div class="tag-list">
+                        <span class="tag">AWS</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">Hybrid</span>
+                    </div>
+                    <div class="card-footer">
+                        <div class="stipend">₹ 18,000 / month</div>
+                        <button class="btn-apply">View Details</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Progress Section (Simplified) -->
+            <div class="section-header" style="margin-top: 50px;">
+                <h3>Active Progress</h3>
+            </div>
+            <div class="progress-box" style="background: #fff; padding: 30px; border-radius: 20px; box-shadow: var(--shadow);">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 20px;">
+                     <div>
+                         <h4 style="margin-bottom: 5px;">MERN Internship at TechCorp</h4>
+                         <span style="color: var(--text-grey); font-size: 0.9rem;">Started: March 01, 2026</span>
+                     </div>
+                     <div style="text-align: right;">
+                         <div style="color: var(--primary); font-weight: 700; margin-bottom: 5px;">40% Completed</div>
+                         <span style="color: var(--text-grey); font-size: 0.9rem;">Week 4 of 12</span>
+                     </div>
+                </div>
+                <div style="height: 10px; background: #f1f2f6; border-radius: 5px; overflow: hidden;">
+                    <div style="width: 40%; height: 100%; background: var(--primary);"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="/scripts/dashboard.js"></script>
+</body>
+</html>

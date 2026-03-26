@@ -1,0 +1,50 @@
+{
+  "students": [
+    {
+      "studentId": "21CSP01",
+      "name": "Alex Johnson",
+      "branch": "Computer Engineering",
+      "semester": 6,
+      "cgpa": 8.5,
+      "skills": ["JavaScript", "Node.js", "React"]
+    },
+    {
+      "studentId": "21CSP02",
+      "name": "Maria Garcia",
+      "branch": "Information Technology",
+      "semester": 6,
+      "cgpa": 9.2,
+      "skills": ["Python", "Django", "SQL"]
+    }
+  ],
+  "companies": [
+    {
+      "companyName": "TechCorp",
+      "industry": "Software",
+      "location": "Ahmedabad",
+      "website": "https://techcorp.com"
+    },
+    {
+      "companyName": "InnoSoft",
+      "industry": "AI/ML",
+      "location": "Bangalore",
+      "website": "https://innosoft.ai"
+    }
+  ],
+  "internships": [
+    {
+      "title": "Full Stack Developer Intern",
+      "company": "TechCorp",
+      "stipend": "15,000",
+      "duration": "3 Months",
+      "skills": ["MERN Stack", "Git"]
+    },
+    {
+      "title": "Data Science Intern",
+      "company": "InnoSoft",
+      "stipend": "20,000",
+      "duration": "6 Months",
+      "skills": ["Python", "TensorFlow"]
+    }
+  ]
+}
