@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coordinator Dashboard | Internship Approval Portal</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/premium-dashboard.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <header class="sidebar-header">
+            <a href="#" class="brand">
+                <img src="/img/image-2.png" alt="Logo" class="brand-logo">
+                <span class="brand-name">Portal Admin</span>
+            </a>
+        </header>
+        
+        <nav class="nav-links">
+            <a href="#" class="nav-item active">
+                <i class="fas fa-th-large"></i>
+                <span>Review Submissions</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-id-card"></i>
+                <span>Pending NOCs</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-check-double"></i>
+                <span>Completion Status</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-chart-pie"></i>
+                <span>Analytics</span>
+            </a>
+        </nav>
+        
+        <div class="sidebar-footer" style="margin-top: auto;">
+            <a href="/index.html" class="nav-item logout">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Log out</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-wrapper">
+        <header class="top-bar">
+            <div class="page-title">
+                <h2>Reviewing Submissions</h2>
+            </div>
+            
+            <div class="user-profile-bar">
+                <div class="profile-group" style="display: flex; align-items: center; gap: 10px; border-left: 1px solid #eee; padding-left: 20px;">
+                    <div class="text-right" style="text-align: right;">
+                        <h4 style="font-size: 0.9rem;">Faculty Coordinator</h4>
+                        <p style="font-size: 0.75rem; color: #7f8c8d;">CSE Department</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="content-area">
+            <div class="section-header">
+                <h3>Students Waiting for Permission</h3>
+            </div>
+            
+            <div class="table-container" style="background: white; padding: 25px; border-radius: 20px; box-shadow: var(--shadow); overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid #f1f2f6; color: #7f8c8d; font-size: 0.9rem;">
+                            <th style="padding: 15px;">Student / Enrollment</th>
+                            <th style="padding: 15px;">Company Name</th>
+                            <th style="padding: 15px;">Mentor</th>
+                            <th style="padding: 15px;">Offer Letter</th>
+                            <th style="padding: 15px;">Status</th>
+                            <th style="padding: 15px;">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="submissionTableBody">
+                        <!-- Filled by JS -->
+                        <tr>
+                            <td colspan="6" style="padding:20px; text-align:center;">Loading requests...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="/scripts/dashboard.js"></script>
+</body>
+</html>
